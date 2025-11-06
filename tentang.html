@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tentang — SEMESTA Grup</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-b from-purple-50 to-white text-gray-800">
+  <header class="bg-white/60 sticky top-0 backdrop-blur z-40 shadow-sm">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-4"><img src="assets/logo-semesta.svg" class="h-12" alt="logo"/></a>
+      <nav class="space-x-6 text-sm font-medium">
+        <a href="index.html">Beranda</a>
+        <a href="tentang.html" class="text-purple-700">Tentang</a>
+        <a href="galeri.html">Galeri</a>
+        <a href="daftar.html" class="text-white bg-gradient-to-r from-purple-600 to-purple-400 px-4 py-2 rounded-lg">Daftar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-6 py-12">
+    <h1 class="text-3xl font-bold text-purple-700">Tentang SEMESTA Grup</h1>
+    <p class="mt-4 text-gray-600">SEMESTA Grup adalah komunitas yang bertujuan mengumpulkan individu kreatif, profesional, dan pegiat inovasi untuk saling bertukar ide, berkolaborasi dalam proyek, dan mengembangkan keterampilan melalui mentorship dan event.</p>
+
+    <section class="mt-8 grid md:grid-cols-2 gap-6">
+      <div class="bg-white rounded-xl p-6 shadow">
+        <h3 class="font-semibold text-purple-700">Visi</h3>
+        <p class="mt-2 text-sm text-gray-600">Menjadi pusat komunitas inovatif yang berdampak positif pada ekosistem lokal dan nasional.</p>
+      </div>
+      <div class="bg-white rounded-xl p-6 shadow">
+        <h3 class="font-semibold text-purple-700">Misi</h3>
+        <ol class="mt-2 text-sm text-gray-600 list-decimal list-inside space-y-1">
+          <li>Mendukung pengembangan keterampilan anggota melalui workshop dan mentorship.</li>
+          <li>Menyediakan ruang kolaborasi untuk proyek nyata dan portofolio.</li>
+          <li>Membangun jaringan profesional yang solid dan berkelanjutan.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="mt-8">
+      <h2 class="text-xl font-semibold">Struktur & Program</h2>
+      <p class="mt-2 text-sm text-gray-600">Kami menyelenggarakan meetup rutin, bootcamp, program mentorship, dan hackathon internal untuk anggota terpilih.</p>
+    </section>
+  </main>
+
+  <footer class="border-t py-6 mt-12">
+    <div class="max-w-6xl mx-auto px-6 text-sm text-gray-600 flex items-center justify-between">
+      <div class="flex items-center gap-4"><img src="assets/logo-semesta.svg" class="h-8" /></div>
+      <div>&copy; <span id="year2"></span> SEMESTA Grup</div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year2').textContent = new Date().getFullYear();</script>
+</body>
+</html>
